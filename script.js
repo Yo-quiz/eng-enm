@@ -1,18 +1,18 @@
 const yoKaiList = [
-  { "name": "Gran Enma", "img": "Gran_Enma.png" },
-  { "name": "Enma Ancestral", "img": "Enma_Ancestral.png" },
-  { "name": "Gran Enma Iluminado", "img": "Gran_Enma_Iluminado.png" },
-  { "name": "Enma Solar", "img": "Enma_Solar.png" },
-  { "name": "Enma Infinito", "img": "Enma_Infinito.png" },
-  { "name": "Enma Umbrío", "img": "Enma_Umbrio.png" },
+  { "name": "Lord Enma", "img": "Gran_Enma.png" },
+  { "name": "Ancient Enma", "img": "Enma_Ancestral.png" },
+  { "name": "Lord Enma Awoken", "img": "Gran_Enma_Iluminado.png" },
+  { "name": "Solar Enma", "img": "Enma_Solar.png" },
+  { "name": "Infinite Enma", "img": "Enma_Infinito.png" },
+  { "name": "Umbral Enma", "img": "Enma_Umbrio.png" },
     { name: "Enma", img: "Enma.png" },
-    { name: "Enma Oscuro", aliases: ["Dark Enma", "Yami Enma"], img: "Enma_Oscuro.png" },
-    { name: "Lord Ananta", aliases: ["Lord Ananta", "Gran Ananta", "Jaou Kaira"], img: "Lord_Ananta.png" },
+    { name: "Dark Enma", aliases: ["Dark Enma", "Yami Enma"], img: "Enma_Oscuro.png" },
+    { name: "Lord Ananta", aliases: ["Lord Ananta", "Jaou Kaira"], img: "Lord_Ananta.png" },
     { name: "Enma Meiou Maka", img: "Enma_Meiou_Maka.png" },
     { name: "Enmanyan", aliases: ["Enmanyan", "Enma Neko'ou Matatabi"], img: "Enmanyan.png" },
     { name: "Enma Ryuuou Mizuchi", img: "Enma_Ryuuou_Mizuchi.png" },
     { name: "Enma Raou Tekakku", img: "Enma_Raou_Tekakku.png" },
-    { name: "Lord Acala", aliases: ["Lord Acala", "Gran Acala", "Fudou Myouou"], img: "Lord_Acala.png" },
+    { name: "Lord Acala", aliases: ["Lord Acala", "Fudou Myouou"], img: "Lord_Acala.png" },
 ];
 
 let score = 0; 
@@ -137,7 +137,7 @@ function showCongratsImage() {
 
     // Título
     const title = document.createElement("h2");
-    title.textContent = `¡Enhorabuena! Has adivinado todos los Yo-kai en ${tiempoTotal}`;
+    title.textContent = `Congrats! You've guessed all the Yo-kai in ${tiempoTotal}`;
     title.style.marginTop = "40px";
     title.style.marginBottom = "30px";
     title.style.fontSize = "22px";
@@ -145,7 +145,7 @@ function showCongratsImage() {
     // Texto Twitter
     const followText = document.createElement("p");
     followText.innerHTML = `
-        Si te ha gustado, ¿por qué no seguirme en twitter?: 
+        If you liked it, why not follow me on twitter?: 
         <a href="https://x.com/salty_baconV2" target="_blank" style="color:#4fc3ff; text-decoration:none;">
         @Salty_BaconV2
         </a>
